@@ -1,0 +1,92 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.build/
+.dist/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# -----------------------------
+# Editors / OS
+# -----------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Data / intermediates (not versioned)
+# -----------------------------
+*.h5
+*.hdf5
+*.npz
+*.nc
+*.csv
+*.tsv
+*.parquet
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.bz2
+
+# -----------------------------
+# LOGS & scratch
+# -----------------------------
+*.log
+logs/
+tmp/
+temp/
+.cache/
+.mypy_cache/
+.pytype/
+.pytest_cache/
+
+# -----------------------------
+# FIGURES (exclude ALL images/plots)
+# -----------------------------
+# Raster
+*.png
+*.jpg
+*.jpeg
+*.jpe
+*.jfif
+*.webp
+*.bmp
+*.gif
+*.tif
+*.tiff
+
+# Vector
+*.svg
+*.eps
+*.ps
+*.pdf
+
+# Notebooks' embedded exports
+*.ppt
+*.pptx
+*.key
+
+# Common figure folders
+figs/
+fig/
+figures/
+plots/
+images/
+imgs/
+graphics/
+
+# -----------------------------
+# Notebooks (tracked, but large outputs excluded)
+# -----------------------------
+# Keep .ipynb but ignore heavy exports above
+__pycache__/
+.ipynb_checkpoints/
+fig*/  images*/  plots*/  graphics*/
+*.png *.jpg *.jpeg *.webp *.gif *.tif *.tiff *.svg *.eps *.ps *.pdf
